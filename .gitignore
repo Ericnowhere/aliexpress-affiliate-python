@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# 虚拟环境
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 重要：不要把密钥上传到 GitHub！
+# config.py 包含你的真实密钥，不应该上传
+# 但我们提供了 config.py.example 作为模板
+config.py

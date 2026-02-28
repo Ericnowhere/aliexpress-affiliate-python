@@ -1,0 +1,23 @@
+# ============================================================
+# 速卖通联盟 API 配置文件模板
+# AliExpress Affiliate API Configuration Template
+# ============================================================
+# 使用方法：
+# 1. 复制此文件并重命名为 config.py
+# 2. 将下面的占位符替换为你自己的真实密钥
+# ============================================================
+
+# 你的 App Key（在速卖通开放平台创建应用后获得）
+APP_KEY = "YOUR_APP_KEY_HERE"
+
+# 你的 App Secret（在速卖通开放平台创建应用后获得）
+APP_SECRET = "YOUR_APP_SECRET_HERE"
+
+# 你的推广追踪 ID（在速卖通联盟后台获得）
+TRACKING_ID = "YOUR_TRACKING_ID_HERE"
+
+# 默认语言（CN = 中文, EN = 英文）
+LANGUAGE = "CN"
+
+# 默认货币（CNY = 人民币, USD = 美元, EUR = 欧元）
+CURRENCY = "CNY"
